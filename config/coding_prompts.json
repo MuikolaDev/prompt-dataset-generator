@@ -1,0 +1,14 @@
+{
+  "template": "Write a {{ language }} function that {{ task }}. The code should be {{ tone }} and include {{ requirement }}.",
+  "variables": {
+    "language": ["Python", "JavaScript", "C++", "Rust", "Go"],
+    "task": [
+      "sorts an array using quicksort",
+      "reverses a string in place",
+      "calculates the 100th Fibonacci number",
+      "parses a JSON string safely"
+    ],
+    "tone": ["highly optimized for performance", "beginner-friendly and easy to read", "production-ready"],
+    "requirement": ["comprehensive docstrings", "type hints", "error handling for edge cases"]
+  }
+}
